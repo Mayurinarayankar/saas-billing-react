@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Saas-Billing-module-web apis")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f64ab4508bdbffbbdde3f039583199ad77ac8d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c628b524a44d4c29bcbb6a46d65014ede577d849")]
 [assembly: System.Reflection.AssemblyProductAttribute("Saas-Billing-module-web apis")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Saas-Billing-module-web apis")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

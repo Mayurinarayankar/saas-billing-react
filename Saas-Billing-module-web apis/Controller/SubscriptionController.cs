@@ -7,17 +7,17 @@ namespace SaaSBillingAPI.Controllers
     [Route("api/[controller]")]
     public class SubscriptionController : ControllerBase
     {
-        private readonly ISubscriptionRepository _repo;
+        private readonly ISubscriptionService _service;
 
-        public SubscriptionController(ISubscriptionRepository repo)
+        public SubscriptionController(ISubscriptionService service)
         {
-            _repo = repo;
+            _service = service;
         }
 
         [HttpPost]
         public async Task<IActionResult> Subscribe(int userId, int planId)
         {
-            await _repo.Subscribe(userId, planId);
+            await _service.Subscribe(userId, planId);
 
             return Ok("Subscribed Successfully");
         }

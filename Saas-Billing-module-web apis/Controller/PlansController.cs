@@ -1,24 +1,23 @@
 using Microsoft.AspNetCore.Mvc;
 using Saas_Billing_module_web_apis.Interfaces;
 
-
 namespace SaaSBillingAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
     public class PlansController : ControllerBase
     {
-        private readonly IPlanRepository _repo;
+        private readonly IPlanService _planService;
 
-        public PlansController(IPlanRepository repo)
+        public PlansController(IPlanService planService)
         {
-            _repo = repo;
+            _planService = planService;
         }
 
         [HttpGet]
         public async Task<IActionResult> GetPlans()
         {
-            var plans = await _repo.GetPlans();
+            var plans = await _planService.GetPlans();
 
             return Ok(plans);
         }
