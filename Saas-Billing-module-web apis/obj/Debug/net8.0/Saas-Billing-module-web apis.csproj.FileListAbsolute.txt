@@ -1,0 +1,29 @@
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\appsettings.Development.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\appsettings.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.staticwebassets.endpoints.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.exe
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.deps.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.runtimeconfig.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Saas-Billing-module-web apis.pdb
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.AssemblyInfoInputs.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.AssemblyInfo.cs
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.csproj.CoreCompileInputs.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.MvcApplicationPartsAssemblyInfo.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.sourcelink.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\scopedcss\bundle\Saas-Billing-module-web apis.styles.css
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\staticwebassets.build.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\staticwebassets.development.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\swae.build.ex.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\refint\Saas-Billing-module-web apis.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.pdb
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.genruntimeconfig.cache
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\ref\Saas-Billing-module-web apis.dll
