@@ -14,11 +14,17 @@ namespace Saas_Billing_module_web_apis.Repository
             _context = context;
         }
 
-        public async Task<User> Register(User user)
+        public async Task<User> Register(RegisterDto registerDto)
         {
-            _context.Users.Add(user);
+            _context.Users.Add(new User
+            {
+                Name = registerDto.Name,
+                Email = registerDto.Email,
+                Password = registerDto.Password
+            });
             await _context.SaveChangesAsync();
-            return user;
+            return await _context.Users
+                .FirstOrDefaultAsync(x => x.Email == registerDto.Email);
         }
 
         public async Task<User> Login(string email, string password)

@@ -17,17 +17,18 @@ namespace SaaSBillingAPI.Controllers
         }
 
         [HttpPost("register")]
-        public async Task<IActionResult> Register(User user)
+        public async Task<IActionResult> Register(RegisterDto registerDto)
         {
-            var result = await _service.Register(user);
+            var result = await _service.Register(registerDto);
 
             return Ok(result);
+
         }
 
         [HttpPost("login")]
-        public async Task<IActionResult> Login(User login)
+        public async Task<IActionResult> Login(LoginDto loginDto)
         {
-            var user = await _service.Login(login.Email, login.Password);
+            var user = await _service.Login(loginDto.Email, loginDto.Password);
 
             if (user == null)
                 return Unauthorized();

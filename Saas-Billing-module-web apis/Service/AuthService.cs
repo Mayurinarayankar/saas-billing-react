@@ -11,14 +11,14 @@ using Saas_Billing_module_web_apis.Model;
             _repo = repo;
         }
 
-        public async Task<User> Register(User user)
+        public async Task<User> Register(RegisterDto registerDto)
         {
             // business logic
 
-            if (string.IsNullOrEmpty(user.Email))
+            if (string.IsNullOrEmpty(registerDto.Email))
                 throw new Exception("Email required");
 
-            return await _repo.Register(user);
+            return await _repo.Register(registerDto);
         }
 
         public async Task<User> Login(string email, string password)

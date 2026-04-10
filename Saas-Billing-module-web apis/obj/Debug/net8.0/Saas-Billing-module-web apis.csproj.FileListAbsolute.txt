@@ -133,3 +133,8 @@ D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\b
 D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
 D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.csproj.AssemblyReference.cache
 D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Bil.E942AA02.Up2Date
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Nwe-React-Project\Saas-Billing-module-web apis\Saas-Billing-module-web apis\obj\Debug\net8.0\Saas-Billing-module-web apis.MvcApplicationPartsAssemblyInfo.cs
