@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "5kmoRQRWNnM=",
+  "success": true,
+  "projectFilePath": "D:\\Nwe-React-Project\\Saas-Billing-module-web apis\\Saas-Billing-module-web apis\\Saas-Billing-module-web apis.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\8.0.25\\microsoft.dotnet.ilcompiler.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.25\\microsoft.net.illink.tasks.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.25\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.25\\microsoft.netcore.app.runtime.win-x64.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.25\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.25\\microsoft.aspnetcore.app.runtime.win-x64.8.0.25.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\8.0.25\\runtime.win-x64.microsoft.dotnet.ilcompiler.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}
